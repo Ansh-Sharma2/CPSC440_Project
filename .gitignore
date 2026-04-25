@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv/
+venv/
+env/
+conda-meta/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+log/
+wandb/
+runs/
+tensorboard/
+events.out.tfevents.*
+
+# Model checkpoints / weights
+checkpoints/
+checkpoint/
+ckpt/
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Generated outputs / samples / analysis
+outputs/
+output/
+samples/
+sample_outputs/
+generated/
+generation_outputs/
+analysis_outputs/
+intermediate_outputs/
+predx_intermediates/
+tmp/
+temp/
+
+# Data
+data/
+datasets/
+dataset/
+corpora/
+cache/
+*.jsonl
+*.csv
+*.tsv
+*.parquet
+
+# Hugging Face / model caches
+.cache/
+huggingface/
+hf_cache/
+transformers_cache/
+
+# Backups
+*.bak
+*~
+*.swp
+*.swo
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.bz2
+*.xz
+
+# Slurm
+slurm-*.out
+sl
