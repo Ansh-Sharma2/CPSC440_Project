@@ -1,0 +1,2 @@
+Logging to /arc/project/st-jiaruid-1/asharm/ProphetNet/GENIE/analysis_outputs/test_run/log
+Reading saved model from %s /YOUR/CHECKPOINT/PATH.pt
