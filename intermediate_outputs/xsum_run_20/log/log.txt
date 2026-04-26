@@ -1,5 +1,0 @@
-Logging to /arc/project/st-jiaruid-1/asharm/ProphetNet/GENIE/intermediate_outputs/xsum_run_20/log
-Reading saved model from %s /arc/project/st-jiaruid-1/asharm/ProphetNet/GENIE/checkpoints/GENIE_XSum_Checkpoint
-model_state_dict keys %s odict_keys(['model_dict', 'optimizer_dict', 'scheduler_dict', 'offset'])
-the parameter count is 143983034
-sampling text from random noise...
